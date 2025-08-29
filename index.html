@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman MiniProject</title>
+
+    <!-- CSS External -->
+     <link rel = "stylesheet" href="css\style.css">
+
+     <!-- Tailwind CSS -->
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <!-- Header content -->
+    <header class="main-header py-[8px] px-[4px]">
+        <!-- icon RevoU -->
+         <div class="logo auto-flex ml-5"></div>
+
+         <!-- navbar -->
+          <nav class="flex flex-nowrap mr-5 mb-2">
+            <a href="#home-page" class="border rounded-l-md p-[10px] text-[20px] bg-yellow-500 font-mono">Home</a>
+            <a href="#our-head" class="border p-[10px] text-[20px] bg-yellow-200 font-mono">Our Profile</a>
+            <a href="#portofolio" class="border p-[10px] text-[20px] bg-yellow-200 font-mono">Portofolio</a>
+            <a href="#message-us" class="border rounded-r-md p-[10px] text-[20px] bg-yellow-200 font-mono">Message Us</a>
+          </nav>
+
+    </header>
+
+        <hr/>
+
+    <!-- Main content -->
+    <main>
+        <!-- Home -->
+        <section id="home-page" class="min-h[500px] auto-flex">
+
+            <header>
+                <h2 class="text-left p-10 text-[40px] font-bold py-[5px]">
+                    Hi, <span id="username"></span> Welcome To Our Website
+                </h2>
+            </header>
+            
+            <p class="text-left px-11 mb-5 text-[20px]">Ini adalah website latihan pertama </p>
+
+                <img class="aspect-2.4/1 mb-15" src = "./IMG_0139.JPG" alt="Helm BMC Blade 200"/>
+
+        </section>
+
+        <hr/>
+
+        <!-- Our HeadQuarter -->
+         <section id="our-head" class="min-h[500px]"></section>
+
+            <header>
+                <h2 class="text-left p-10 text-[40px] font-bold py-[16px]">
+                    Our HeadQuarter
+                </h2>
+            </header>
+            
+            <!-- HQ 1 -->
+            <div class="profile1 auto-flex ml-30 mb-5 mt-5">
+                <div class="profile2 auto-flex ml-90 mb-5 mt-5">
+                    <div class="profile3 auto-flex ml-90 mb-5 mt-5"></div>
+                </div>
+            </div>
+            
+            <div class="text-[20px] ml-57.5 mb-10">Surabaya 
+                <span class="ml-67 ">Semarang
+                    <span class="ml-73">Kediri</span>
+                </span>
+            </div>
+            
+         <hr/>
+
+         <!-- message us -->
+          <section id="message-us"  class="min-h[500px]"></section>
+
+            <header>
+                <h2 class="text-left p-10 text-[40px] font-bold py-[16px]">
+                    Message us
+                </h2>
+            </header>
+
+            
+            <!-- <form class="space-y-6 max-w-md">
+                <label for="name-input" class="block py-[10px] ps-[30px] mx-20 mb-1">
+                    Name: 
+                    <input type="text" id="name-input" class="border p-[1px] w-100 rounded-sm px-[10px] mx-20" required>
+                </label>
+
+                <label for="tanggal-input" class="block py-[10px] ps-[30px] mx-20 mb-1">
+                    Tanggal Lahir:
+                    <input type="date" id="tanggal-input" class="border p-[1px] w-100 rounded-sm px-[10px] mx-7" required>
+                </label>
+
+                <label for="gender-input" class="block py-[10px] ps-[30px] mx-20 mb-1">
+                    Jenis Kelamin:
+                    <input type="radio" value="male" name="jenis-kelamin" class="w-15 ml-4">Laki Laki
+                    <input type="radio" value="female" name="jenis-kelamin" class="w-20 ml-4">Perempuan
+                </label>
+
+                <label for="pesan-input" class="block py-[10px] ps-[30px] px-[1px] mx-20 mb-1">
+                    Pesan: 
+                    <textarea id="pesan-input" class="border w-100 h-50 rounded-sm mx-20" required> </textarea>
+                </label>
+
+                <button type="submit" onclick="validateForm();" class="outline-2 outline-offset-2 outline-solid
+                p-[10px] 
+                w-100 
+                mx-28
+                mb-2
+                mt-5
+                w-131
+                rounded-xl">Send Message</button>
+            </form>
+            
+            <form class="px-[16px] flex flex-wrap">
+                <textarea id="pesan-input" class="border w-100 h-100 rounded-sm mx-200 mt-" readonly> </textarea>
+            </form> -->
+
+            <form class="space-y-6 mt-7 ml-3 mr-5">
+                <!-- Nama -->
+                <div class="flex items-center space-x-4">
+                    <label for="nama-input" class="w-24 text-right font-medium text-[20px]">Nama</label>
+                    <span>:</span>
+                    <input type="text" id="nama-input" placeholder="Nama" class="flex-1 border rounded-md px-3 py-2"required>
+                </div>
+
+                <!-- Tanggal Lahir -->
+                <div class="flex items-center space-x-4">
+                    <label for="tanggal-input" class="w-24 text-right font-medium text-[20px]">Tanggal Lahir</label>
+                    <span>:</span>
+                    <input type="date" id="tanggal-input" class="flex-1 border rounded-md px-3 py-2 "required>
+                </div>
+
+                <!-- Jenis Kelamin -->
+                <div class="flex items-center space-x-4">
+                    <span class="w-24 text-right font-medium text-[20px]">Jenis Kelamin</span>
+                    <span>:</span>
+                    <div class="flex space-x-6">
+                        <label for = "gender-input" class="flex items-center space-x-2 text-[20px]">
+                            <input type="radio" name="gender-input" value="Laki-Laki" checked class="text-blue-600" required>
+                            <span>Laki-Laki</span>
+                        </label>
+                        <label for="gender-input" class="flex items-center space-x-2 text-[20px]">
+                            <input type="radio" name="gender-input" value="Perempuan" class="text-blue-600"required>
+                            <span>Perempuan</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Pesan -->
+                <div class="flex items-start space-x-4">
+                    <label for="pesan-input" class="w-24 text-right font-medium pt-2 text-[20px]">Pesan</label>
+                    <span class="pt-2">:</span>
+                    <textarea id="pesan-input" name="pesan" placeholder="Pesan" rows="5" class="flex-1 border border-gray-400 rounded-md px-3 py-2 resize-none focus:outline-none focus:ring-2 focus:ring-blue-500" required></textarea>
+                </div>
+
+                <!-- Submit Button -->
+                    <button type="submit" onclick="validateForm()" class="flex w-115 justify-center bg-gray-300 hover:bg-gray-200 text-black py-2 rounded-md ml-10 mb-10 text-[20px]">
+                        Submit
+                    </button>
+
+                <!-- Info Section -->
+                <div class="flex- border p-6 h-fit mb-10">
+                    <p><strong>Current time</strong> : Fri Jun 17 2022 11:27:28 GMT+0100</p>
+                    <br />
+                    <p><strong>Nama</strong> : <span id="result-nama"></span></p>
+                    <p><strong>Tanggal Lahir</strong> : <span id="result-tanggal"></span></p>
+                    <p><strong>Jenis Kelamin</strong> : <span id="result-gender"></span></p>
+                    <p><strong>Pesan</strong> : <span id="result-pesan"></span></p>
+                </div>
+
+            </form>
+    </main>
+
+    <hr/>
+    <!-- Footer content -->
+     <section id="portofolio">
+        <footer class="text-right p-[20px] bg-blue-300">
+            <p>Created by William Dennis</p>
+        </footer>
+     </section>
+    
+
+    <script src="js\script.js"></script>
+</body>
+</html>

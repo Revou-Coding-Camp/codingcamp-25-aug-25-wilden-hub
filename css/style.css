@@ -1,0 +1,47 @@
+.logo{
+    
+         height: 50px;
+         width: 50px;
+         background-color: aquamarine;
+         background-image: url(https://d1csarkz8obe9u.cloudfront.net/posterpreviews/yamaha-logo-design-template-2a186d04b863b074df7c64226ab79f4b_screen.jpg?ts=1714269679);
+         background-size: cover;
+         background-position: center;
+         border-radius: 50%;
+}
+
+.main-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:#6798f3;
+}
+
+.profile1{
+         height: 300px;
+         width: 300px;
+         background-color: aquamarine;
+         background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTM7SyIoo9zZLt4HHw9QAFkAI-7_Z28nKtpQ&s);
+         background-size: cover;
+         background-position: center;
+         border-radius: 50%;
+}
+
+.profile2{
+         height: 300px;
+         width: 300px;
+         background-color: aquamarine;
+         background-image: url(https://assets.promediateknologi.id/crop/0x0:0x0/750x500/webp/photo/p1/04/2023/09/04/Gedung-Lawang-Sewu-di-Semarang-Foto-dari-website-visitjawatengahjatengprovgoid-1306610972.png);
+         background-size: cover;
+         background-position: center;
+         border-radius: 50%;
+}
+
+.profile3{
+         height: 300px;
+         width: 300px;
+         background-color: aquamarine;
+         background-image: url(https://dipalearningcenter.com/images/artikel/photo_2018-07-11_22-56-12_1691942471.jpg);
+         background-size: cover;
+         background-position: center;
+         border-radius: 50%;
+}
